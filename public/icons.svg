@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bluesky-icon" viewBox="0 0 20 20">
+    <rect x="2" y="2" width="16" height="16" rx="4" fill="#0f172a"/>
+    <path d="M6 13.5h8" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M6 10.5h5" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M6 7.5h2.5" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="discord-icon" viewBox="0 0 20 20">
+    <rect x="2" y="2" width="16" height="16" rx="4" fill="#0f172a"/>
+    <path d="M5.5 12.5V7.5" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M10 12.5V5.5" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M14.5 12.5V9" stroke="#fcd34d" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="documentation-icon" viewBox="0 0 20 20">
+    <rect x="3" y="2.5" width="14" height="15" rx="2.5" fill="none" stroke="#22d3ee" stroke-width="1.4"/>
+    <path d="M6.5 7h7" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M6.5 10h7" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M6.5 13h4.5" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="github-icon" viewBox="0 0 20 20">
+    <circle cx="10" cy="10" r="8" fill="none" stroke="#22c55e" stroke-width="1.6"/>
+    <path d="M6.5 11.5 9 9l2 2 3-3" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="14" cy="8" r="1.2" fill="#22c55e"/>
+  </symbol>
+
+  <symbol id="social-icon" viewBox="0 0 20 20">
+    <circle cx="6" cy="7" r="2" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+    <circle cx="14" cy="6" r="2" fill="none" stroke="#22d3ee" stroke-width="1.4"/>
+    <circle cx="11" cy="14" r="2" fill="none" stroke="#22c55e" stroke-width="1.4"/>
+    <path d="M7.7 8.2 9.5 12" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M12.3 7.6 11.8 12" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="x-icon" viewBox="0 0 20 20">
+    <rect x="2" y="2" width="16" height="16" rx="4" fill="#0f172a"/>
+    <path d="M6 14 14 6" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M6 6 9.6 9.6" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M10.4 10.4 14 14" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+</svg>
