@@ -1,9 +1,8 @@
 import { useEffect, useRef } from 'react';
 import type { MetricsPayload } from '@/types';
+import { getWebSocketUrl } from '../lib/runtime';
 
-const WS_URL = import.meta.env.DEV
-  ? 'ws://localhost:4000/ws'
-  : `${window.location.protocol === 'https:' ? 'wss' : 'ws'}://${window.location.host}/ws`;
+const WS_URL = getWebSocketUrl();
 
 export function useWebSocket(onMessage: (data: MetricsPayload) => void, enabled = true) {
   const onMessageRef = useRef(onMessage);

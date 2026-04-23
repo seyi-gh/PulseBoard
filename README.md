@@ -24,7 +24,8 @@ Frontend de PulseBoard, un dashboard de analitica e-commerce en tiempo real con 
 ## Demo
 
 - Frontend desplegable en cualquier proveedor estatico (Render, Vercel, Netlify).
-- Diseñado para conectarse al backend de PulseBoard por `/api` y `/ws`.
+- En produccion necesita apuntar al backend real con `VITE_API_URL` y, opcionalmente, `VITE_WS_URL`.
+- En local usa el proxy de Vite hacia `http://localhost:4000`.
 
 ## Tabla de contenido
 
@@ -109,6 +110,15 @@ Endpoints utilizados por el frontend:
 - `GET /api/metrics/export`
 - `GET /health`
 - `WS /ws`
+
+## Variables de entorno
+
+Define estas variables en tu proveedor de despliegue:
+
+- `VITE_API_URL` para el backend HTTP, por ejemplo `https://tu-backend.onrender.com/api`
+- `VITE_WS_URL` para el WebSocket, por ejemplo `wss://tu-backend.onrender.com/ws`
+
+Si `VITE_WS_URL` no se define, el frontend lo deriva automaticamente desde `VITE_API_URL`.
 
 ## Ejecucion local
 

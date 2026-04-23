@@ -1,7 +1,8 @@
 import axios from 'axios';
 import type { MetricsPayload, FilterParams } from '@/types';
+import { getApiBaseUrl, joinServiceUrl } from './runtime';
 
-const client = axios.create({ baseURL: '/api' });
+const client = axios.create({ baseURL: getApiBaseUrl() });
 
 export async function fetchMetrics(filters: FilterParams): Promise<MetricsPayload> {
   const { data } = await client.get<MetricsPayload>('/metrics', { params: filters });
@@ -22,7 +23,7 @@ export async function exportCSV(filters: FilterParams): Promise<void> {
 }
 
 export async function pingServer(): Promise<void> {
-  await axios.get('/health', {
+  await axios.get(joinServiceUrl(getApiBaseUrl(), '/health'), {
     timeout: 8000,
   });
 }
